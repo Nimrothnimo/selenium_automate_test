@@ -1,0 +1,10 @@
+base\BaseTest.class
+pages\ProductsPage.class
+org\example\Main.class
+pages\CheckoutCompletePage.class
+utils\ElementHelper.class
+pages\LoginPage.class
+pages\CartPage.class
+pages\CheckoutPage.class
+pages\CheckoutOverviewPage.class
+utils\ExtentManager.class

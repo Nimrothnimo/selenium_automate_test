@@ -1,0 +1,8 @@
+tests\CartTest.class
+tests\CartDetailsTest.class
+tests\CheckoutTest.class
+listeners\TestListener.class
+tests\MultipleCartTest.class
+tests\ProductsTest.class
+tests\LoginTest.class
+tests\RemoveCartTest.class
